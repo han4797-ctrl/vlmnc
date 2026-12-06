@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#071525">
   <title>VL M&C | 자원 무역</title>
   <meta name="description" content="VL M&C는 인도네시아 산지를 중심으로 비철금속·알루미늄·주석·우드펠릿·EN590 경유·금·팜유 폐촉매·수산물을 B2B로 소싱하고, 규격·검수 후 인도합니다.">
-  <meta name="keywords" content="VL M&C, 서울, 인천, 구리 스크랩, 황동, 황동 괴, brass, 알루미늄 잉곳, 주석 괴, 니켈 바, 우드펠릿, EN590, 경유, ULSD, 금, 팜유 폐촉매, 수산물, 바다가재, 랍스터, 건해삼, 골뱅이, 새우, 참치 가공품, gold, spent catalyst, nickel bar, 비철금속, 자원무역, 발전, 발전 사업">
+  <meta name="keywords" content="VL M&C, 서울, 인천, 구리 스크랩, 황동, 황동 괴, brass, 알루미늄 잉곳, 주석 괴, 니켈 바, 우드펠릿, EN590, 경유, ULSD, 금, 팜유 폐촉매, 수산물, 바다가재, 랍스터, 건해삼, 골뱅이, 새우, 참치 가공품, gold, spent catalyst, nickel bar, 비철금속, 자원무역, 발전, 발전 사업, 태양광, 태양광 발전소, BESS, solar PV">
   <link rel="canonical" href="https://vlmnc.net/" id="canonicalLink">
   <link rel="alternate" hreflang="ko" href="https://vlmnc.net/?lang=ko">
   <link rel="alternate" hreflang="id" href="https://vlmnc.net/?lang=id">
@@ -57,7 +57,7 @@
       "addressCountry": "KR"
     },
     "areaServed": ["ID", "KR", "CN"],
-    "knowsAbout": ["Copper Scrap", "Aluminum Ingot", "Wood Pellets", "EN590 Diesel", "ULSD", "Nickel Bar", "Gold", "Spent Palm Catalyst", "Spiny Lobster", "Dried Sea Cucumber", "Babylon Snail", "Shrimp", "Crab", "Processed Tuna"]
+    "knowsAbout": ["Copper Scrap", "Aluminum Ingot", "Wood Pellets", "EN590 Diesel", "ULSD", "Nickel Bar", "Gold", "Spent Palm Catalyst", "Spiny Lobster", "Dried Sea Cucumber", "Babylon Snail", "Shrimp", "Crab", "Processed Tuna", "Solar PV Power Plant", "Battery Energy Storage"]
   }
   </script>
 </head>
@@ -160,7 +160,7 @@
         <article>
           <span>05</span>
           <h3 data-i18n="strip.pow.t">발전</h3>
-          <p data-i18n="strip.pow.p">자원과 연계한 발전 사업 · 2026년 10월부터 추진</p>
+          <p data-i18n="strip.pow.p">태양광 발전소 50 MW 블록 · BESS · 2026년 10월부터 추진</p>
         </article>
       </div>
     </section>
@@ -540,6 +540,17 @@
             <em>Dried Sea Cucumber</em>
           </span>
         </a>
+        <a class="material" href="#solar" data-goto="power">
+          <picture>
+            <source type="image/webp" srcset="assets/opt/solar-plant-400.webp 400w, assets/opt/solar-plant-640.webp 640w, assets/opt/solar-plant-900.webp 900w, assets/opt/solar-plant-1200.webp 1200w" sizes="(min-width: 1024px) 25vw, 50vw">
+            <img src="assets/solar-plant.jpg" alt="대형 태양광 발전소의 모듈 배열" width="1200" height="800" loading="lazy" data-i18n-alt="p.solar.alt">
+          </picture>
+          <span>
+            <small>12</small>
+            <strong data-i18n="p.solar.mt">태양광 발전</strong>
+            <em>Solar PV + BESS</em>
+          </span>
+        </a>
 
       </section>
 
@@ -565,6 +576,11 @@
                   aria-selected="false" aria-controls="panel-seafood" data-tab="seafood">
             <span data-i18n="org.sea.t">수산물</span>
             <small>Seafood</small>
+          </button>
+          <button class="tab" id="tab-power" type="button" role="tab" tabindex="-1"
+                  aria-selected="false" aria-controls="panel-power" data-tab="power">
+            <span data-i18n="strip.pow.t">발전</span>
+            <small>Solar · BESS</small>
           </button>
         </div>
 
@@ -1376,6 +1392,85 @@
             </article>
           </div>
         </div>
+        <div class="tab-panel" id="panel-power" role="tabpanel" aria-labelledby="tab-power" tabindex="0" hidden>
+          <p class="panel-lead" data-i18n="panel.pow.lead">유틸리티급 태양광 발전소와 에너지 저장 장치(BESS)입니다. 50 MW 표준 블록을 반복 배치해 단계적으로 확장합니다.</p>
+          <div class="product-grid">
+            <article class="product-card product-showroom reveal" id="solar" data-tone="solar">
+              <figure class="product-visual">
+                <picture>
+                  <source type="image/webp" srcset="assets/opt/solar-plant-400.webp 400w, assets/opt/solar-plant-640.webp 640w, assets/opt/solar-plant-900.webp 900w, assets/opt/solar-plant-1200.webp 1200w" sizes="(min-width: 1024px) 46vw, 92vw">
+                  <img src="assets/solar-plant.jpg" alt="대형 태양광 발전소의 모듈 배열" width="1200" height="800" loading="lazy" data-i18n-alt="p.solar.alt">
+                </picture>
+                <figcaption class="showroom-overlay">
+                  <p class="showroom-kicker">Power · Solar PV + BESS</p>
+                  <ul class="spec-badges">
+                    <li>
+                      <strong>62.5 MWp</strong>
+                      <span data-i18n="p.solar.badge.dc">모듈 용량</span>
+                    </li>
+                    <li>
+                      <strong>50 MWac</strong>
+                      <span data-i18n="p.solar.badge.ac">인버터 출력</span>
+                    </li>
+                    <li>
+                      <strong>100 MWh</strong>
+                      <span data-i18n="p.solar.badge.bess">BESS 저장</span>
+                    </li>
+                    <li>
+                      <strong>10–12M</strong>
+                      <span data-i18n="p.solar.badge.cod">착공→상업운전</span>
+                    </li>
+                  </ul>
+                </figcaption>
+              </figure>
+              <div class="product-body">
+                <p class="product-en">Utility-scale Solar PV · 50 MW Block</p>
+                <h3 data-i18n="p.solar.t">태양광 발전소</h3>
+                <p data-i18n="p.solar.d">50 MW 블록 단위의 태양광 발전소입니다. N형 TOPCon 양면 모듈, 스트링 인버터, 33/132 kV 변전소, LFP 배터리 저장 장치와 관제(SCADA) 시스템으로 구성하며, 블록을 반복 배치해 수백 MW 규모로 확장합니다.</p>
+                <dl class="spec-board">
+                  <div>
+                    <dt data-i18n="spec.module">모듈</dt>
+                    <dd data-i18n="p.solar.mod.v">700 Wp급 N형 TOPCon 양면</dd>
+                  </div>
+                  <div>
+                    <dt data-i18n="spec.inverter">인버터</dt>
+                    <dd data-i18n="p.solar.inv.v">350 kW 스트링 × 145대</dd>
+                  </div>
+                  <div>
+                    <dt data-i18n="spec.mv">승압</dt>
+                    <dd data-i18n="p.solar.mv.v">6.6 MVA MV 스테이션 × 8기</dd>
+                  </div>
+                  <div>
+                    <dt data-i18n="spec.sub">변전</dt>
+                    <dd data-i18n="p.solar.sub.v">63 MVA · 33/132 kV GIS</dd>
+                  </div>
+                  <div>
+                    <dt data-i18n="spec.storage">저장</dt>
+                    <dd data-i18n="p.solar.bess.v">LFP 25 MW / 100 MWh</dd>
+                  </div>
+                  <div>
+                    <dt data-i18n="spec.scada">관제</dt>
+                    <dd data-i18n="p.solar.scada.v">SCADA · PPC · 보안 · 기상</dd>
+                  </div>
+                  <div>
+                    <dt data-i18n="spec.yield">발전량</dt>
+                    <dd data-i18n="p.solar.yield.v">연 약 100–110 GWh (추정)</dd>
+                  </div>
+                  <div>
+                    <dt data-i18n="spec.site">부지</dt>
+                    <dd data-i18n="p.solar.site.v">약 70–80 ha</dd>
+                  </div>
+                </dl>
+                <div class="product-cta">
+                  <a class="btn btn-primary" href="assets/docs/vlmc-solar-pv-plant-guide.pdf" target="_blank" rel="noopener" hreflang="ko">
+                    <span data-i18n="p.solar.pdf">구성 해설서 PDF</span>
+                  </a>
+                  <button class="text-link" type="button" data-item="태양광 발전" data-i18n="p.solar.ask">이 사업 문의</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
 
       </div>
     </section>
@@ -1870,6 +1965,14 @@
                 <a href="assets/docs/vlmc-tin-ingot-summary-en.pdf" target="_blank" rel="noopener" hreflang="en">English PDF · 3p</a>
               </p>
             </article>
+            <article class="item-doc">
+              <p class="product-en">Solar PV Plant Guide</p>
+              <h5 data-i18n="idoc.pv.t">태양광 발전소 구성 해설서</h5>
+              <p data-i18n="idoc.pv.p">50 MW 블록 기준 · 모듈·인버터·변전소·BESS·관제 · 발전량과 건설 공정</p>
+              <p class="item-doc-links">
+                <a href="assets/docs/vlmc-solar-pv-plant-guide.pdf" target="_blank" rel="noopener" hreflang="ko" data-i18n="idoc.pv.ko">한국어 PDF · 14p</a>
+              </p>
+            </article>
           </div>
         </div>
       </div>
@@ -1941,6 +2044,7 @@
                 <option value="새우 · 게" data-i18n="form.item.shr">새우 · 게</option>
                 <option value="골뱅이" data-i18n="form.item.gol">골뱅이</option>
                 <option value="참치 가공품" data-i18n="form.item.tuna">참치 가공품</option>
+                <option value="태양광 발전" data-i18n="form.item.solar">태양광 발전</option>
               </optgroup>
               <optgroup label="문서 / Documents" id="optgDocs">
                 <option value="회사 소개서" data-i18n="form.item.profile">회사 소개서</option>

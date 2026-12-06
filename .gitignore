@@ -12,3 +12,6 @@ assets/docs/*
 !assets/docs/vlmc-tin-ingot-summary.pdf
 !assets/docs/vlmc-aluminium-ingot-summary-en.pdf
 !assets/docs/vlmc-tin-ingot-summary-en.pdf
+
+# 예외: 공개용 태양광 발전소 구성 해설서 (국가명·지명·내부 표시 제거본, 2026-12-06)
+!assets/docs/vlmc-solar-pv-plant-guide.pdf

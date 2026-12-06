@@ -25,6 +25,7 @@
   --nickel: #627078;
   --wood: #8a5a32;
   --diesel: #9a7a32;
+  --solar: #2f7fb0;
   --palm: #3e5344;
   --sea: #2f6f86;
   --eboard: #35608f;
@@ -930,6 +931,7 @@ a[href^="mailto:"] {
   box-shadow: 0 10px 26px rgba(15, 28, 50, 0.08);
 }
 .tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.tabs .tab:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .sheet-tabs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .tab,
 .sheet-tab {
@@ -1257,6 +1259,7 @@ a[href^="mailto:"] {
 [data-tone="nickel"] { --accent: var(--nickel); }
 [data-tone="wood"] { --accent: var(--wood); }
 [data-tone="diesel"] { --accent: var(--diesel); }
+[data-tone="solar"] { --accent: var(--solar); }
 [data-tone="gold"] { --accent: var(--gold); }
 [data-tone="palm"] { --accent: var(--palm); }
 [data-tone="sea"] { --accent: var(--sea); }
