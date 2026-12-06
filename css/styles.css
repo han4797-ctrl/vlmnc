@@ -19,7 +19,6 @@
   --gold-soft: #f0e4c4;
   --gold-ink: #6b5314;
   --copper: #b87333;
-  --concentrate: #b87333;
   --brass: #c4a04a;
   --aluminum: #8a97a4;
   --tin: #6f8078;
@@ -1252,7 +1251,6 @@ a[href^="mailto:"] {
 }
 
 [data-tone="copper"] { --accent: var(--copper); }
-[data-tone="concentrate"] { --accent: var(--concentrate); }
 [data-tone="brass"] { --accent: var(--brass); }
 [data-tone="aluminum"] { --accent: var(--aluminum); }
 [data-tone="tin"] { --accent: var(--tin); }
@@ -2711,7 +2709,6 @@ a[href^="mailto:"] {
   }
   .spec-badges li { padding: 8px 10px; }
   .spec-badges strong { font-size: 20px; }
-  .product-showroom[data-tone="concentrate"] .spec-badges strong { font-size: 16px; letter-spacing: 0.02em; }
   .product-thumbs {
     padding: 10px 12px 2px;
     gap: 6px;
@@ -2901,6 +2898,8 @@ a[href^="mailto:"] {
   /* With two tiles left on the last row, let each take half the row. */
   .material:nth-last-child(2):nth-child(4n+1),
   .material:last-child:nth-child(4n+2) { grid-column: span 2; }
+  /* With three tiles left, let the last one fill the gap. */
+  .material:last-child:nth-child(4n+3) { grid-column: span 2; }
   .material strong { font-size: 17px; }
 
   .strip-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
