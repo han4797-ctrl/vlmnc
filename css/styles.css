@@ -1262,6 +1262,7 @@ a[href^="mailto:"] {
 [data-tone="solar"] { --accent: var(--solar); }
 [data-tone="gold"] { --accent: var(--gold); }
 [data-tone="palm"] { --accent: var(--palm); }
+[data-tone="rubber"] { --accent: #8a5a2b; }
 [data-tone="sea"] { --accent: var(--sea); }
 [data-tone="eboard"] { --accent: var(--eboard); }
 [data-tone="ops"] { --accent: var(--ops); }
@@ -2781,7 +2782,7 @@ a[href^="mailto:"] {
     border-bottom: 0;
   }
   .strip article:nth-child(even) { border-right: 0; }
-  .strip article:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+  .strip article:nth-child(-n+4) { border-bottom: 1px solid var(--line); }
   .strip.is-voyage article { border-color: rgba(228, 197, 106, 0.18); }
   .divisions { grid-template-columns: 1fr 1fr; }
   .divisions-roles { grid-template-columns: 1fr 1fr; }
@@ -2903,12 +2904,16 @@ a[href^="mailto:"] {
   .material:last-child:nth-child(4n+2) { grid-column: span 2; }
   /* With three tiles left, let the last one fill the gap. */
   .material:last-child:nth-child(4n+3) { grid-column: span 2; }
+  /* A single tile left on the last row takes the whole row. */
+  .material:last-child:nth-child(4n+1) { grid-column: 1 / -1; }
   .material strong { font-size: 17px; }
 
-  .strip-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .strip-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .strip article,
-  .strip article:nth-child(-n+2),
+  .strip article:nth-child(-n+4),
   .strip article:nth-child(even) { border-bottom: 0; border-right: 1px solid var(--line); }
+  .strip article:nth-child(-n+3) { border-bottom: 1px solid var(--line); }
+  .strip article:nth-child(3n),
   .strip article:last-child { border-right: 0; }
   .strip.is-voyage article { border-color: rgba(228, 197, 106, 0.18); }
 
@@ -3190,3 +3195,11 @@ a[href^="mailto:"] {
   text-underline-offset: 3px;
 }
 .footer-extra:hover { opacity: 1; }
+
+/* Photo credit for licensed third-party images */
+.photo-credit {
+  margin-top: 14px;
+  font-size: 11px;
+  color: var(--muted);
+}
+.photo-credit a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
