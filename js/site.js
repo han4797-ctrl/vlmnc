@@ -145,11 +145,11 @@
       "g.au": "금 바",
       "g.wh": "창고 · 선적 전 검수",
       "doc.title": "자료",
-      "doc.lead": "품목별 공개 요약서는 바로 내려받을 수 있습니다. 회사 소개서와 자원무역 브리핑은 거래 상대를 확인한 뒤 보내 드립니다.",
+      "doc.lead": "품목별 판매 제안서를 영문·중문·국문으로 바로 내려받을 수 있습니다. 가격 조건이 담긴 전체 제안서와 회사 소개서는 거래 상대를 확인한 뒤 보내 드립니다.",
       "doc.tin.t": "인도네시아산 주석 괴 공급 안내",
-      "doc.tin.p": "등급·품질 확인, 인도·결제 조건, 수출 제도, 거래 절차",
+      "doc.tin.p": "Grade A·B, LME 주석 기준, 수출 요건과 거래 절차",
       "doc.al.t": "인도네시아산 1차 알루미늄 잉곳 공급 안내",
-      "doc.al.p": "PT INALUM 쿠알라탄중 제련소산 잉곳 — 등급·규격, 인도·결제 조건, 거래 절차",
+      "doc.al.p": "GB/T 1196 Al99.70, LME + 등급 프리미엄, FOB 인도네시아",
       "doc.pv.t": "태양광 발전소 구성 해설서",
       "doc.pv.p": "50 MW 표준 블록을 예로 든 설비 구성과 사업 검토 수치 해설",
       "doc.req.k": "요청 시 제공",
@@ -159,7 +159,14 @@
       "doc.req.a2": "브리핑 요청",
       "o.prof": "회사 소개서 요청",
       "o.brief": "자원무역 브리핑 요청",
-      "fm.req.note": "요청하실 자료를 선택해 두었습니다. 회사명과 연락처를 적어 주세요."
+      "fm.req.note": "요청하실 자료를 선택해 두었습니다. 회사명과 연락처를 적어 주세요.",
+      "doc.au.p": "정련소 분석 기준 정산, 면허·수출허가 확인, 은행 송금만",
+      "doc.au": "금 도레바 (동아프리카)",
+      "doc.al": "인도네시아산 1차 알루미늄 잉곳 (A7)",
+      "doc.tin": "인도네시아산 주석 괴",
+      "doc.cu.p": "탄자니아·인도네시아산, Cu 99.70% 이상, CIF 부산",
+      "doc.cu": "구리 와이어 스크랩 (밀베리)",
+      "doc.kind": "판매 제안서 · PDF 3p"
     },
 
     en: {
@@ -299,11 +306,11 @@
       "g.au": "Gold bars",
       "g.wh": "Warehouse · pre-shipment check",
       "doc.title": "Documents",
-      "doc.lead": "Public summaries by commodity can be downloaded now. The company profile and trade briefing are sent once the counterparty is verified.",
+      "doc.lead": "Sales proposals for each commodity can be downloaded now in English, Chinese and Korean. The full proposal with price terms and the company profile are sent once the counterparty is verified.",
       "doc.tin.t": "Indonesian tin ingot",
-      "doc.tin.p": "Grades and quality checks, delivery and payment, export rules, deal process",
+      "doc.tin.p": "Grades A and B, LME Tin basis, export rules and process",
       "doc.al.t": "Indonesian primary aluminium ingot",
-      "doc.al.p": "Ingot from the PT INALUM Kuala Tanjung smelter — grades, delivery and payment terms, deal process",
+      "doc.al.p": "GB/T 1196 Al99.70, LME plus grade premium, FOB Indonesia",
       "doc.pv.t": "Solar PV plant guide",
       "doc.pv.p": "Plant components and project-review figures, using a 50 MW standard block (Korean)",
       "doc.req.k": "On request",
@@ -313,7 +320,14 @@
       "doc.req.a2": "Request briefing",
       "o.prof": "Company profile request",
       "o.brief": "Trade briefing request",
-      "fm.req.note": "We have selected the document for you. Please add your company and contact details."
+      "fm.req.note": "We have selected the document for you. Please add your company and contact details.",
+      "doc.au.p": "Settled on refinery assay, licences verified, bank transfer only",
+      "doc.au": "Gold doré (East Africa)",
+      "doc.al": "Indonesian primary aluminium ingot (A7)",
+      "doc.tin": "Indonesian tin ingot",
+      "doc.cu.p": "Tanzanian and Indonesian origin, Cu 99.70% min, CIF Busan",
+      "doc.cu": "Copper wire scrap (Millberry)",
+      "doc.kind": "Sales proposal · PDF 3p"
     },
 
     id: {
@@ -453,11 +467,11 @@
       "g.au": "Emas batangan",
       "g.wh": "Gudang · pemeriksaan pra-pengapalan",
       "doc.title": "Dokumen",
-      "doc.lead": "Ringkasan publik per komoditas dapat diunduh langsung. Profil perusahaan dan briefing perdagangan dikirim setelah mitra diverifikasi.",
+      "doc.lead": "Proposal penjualan per komoditas dapat diunduh langsung dalam bahasa Inggris, Mandarin, dan Korea. Proposal lengkap dengan syarat harga dan profil perusahaan dikirim setelah mitra diverifikasi.",
       "doc.tin.t": "Timah batangan Indonesia",
-      "doc.tin.p": "Grade dan pemeriksaan mutu, penyerahan dan pembayaran, aturan ekspor, proses transaksi",
+      "doc.tin.p": "Grade A dan B, acuan LME Tin, aturan ekspor dan proses",
       "doc.al.t": "Ingot aluminium primer Indonesia",
-      "doc.al.p": "Ingot dari smelter PT INALUM Kuala Tanjung — grade, syarat penyerahan dan pembayaran, proses transaksi",
+      "doc.al.p": "GB/T 1196 Al99.70, LME plus premi grade, FOB Indonesia",
       "doc.pv.t": "Panduan pembangkit listrik tenaga surya",
       "doc.pv.p": "Komponen pembangkit dan angka kajian proyek dengan contoh blok standar 50 MW (bahasa Korea)",
       "doc.req.k": "Atas permintaan",
@@ -467,7 +481,14 @@
       "doc.req.a2": "Minta briefing",
       "o.prof": "Permintaan profil perusahaan",
       "o.brief": "Permintaan briefing perdagangan",
-      "fm.req.note": "Dokumen sudah kami pilihkan. Silakan isi nama perusahaan dan kontak Anda."
+      "fm.req.note": "Dokumen sudah kami pilihkan. Silakan isi nama perusahaan dan kontak Anda.",
+      "doc.au.p": "Berdasarkan assay kilang, izin diverifikasi, hanya transfer bank",
+      "doc.au": "Emas doré (Afrika Timur)",
+      "doc.al": "Ingot aluminium primer Indonesia (A7)",
+      "doc.tin": "Timah batangan Indonesia",
+      "doc.cu.p": "Asal Tanzania dan Indonesia, Cu min. 99,70%, CIF Busan",
+      "doc.cu": "Skrap kawat tembaga (Millberry)",
+      "doc.kind": "Proposal penjualan · PDF 3 hlm"
     },
 
     zh: {
@@ -607,11 +628,11 @@
       "g.au": "金条",
       "g.wh": "仓库 · 装运前查验",
       "doc.title": "资料下载",
-      "doc.lead": "各品类公开简介可直接下载。公司简介与贸易简报在核实交易方后提供。",
+      "doc.lead": "各品类销售提案可直接下载英文、中文和韩文版本。含价格条款的完整提案及公司简介，在核实交易方后提供。",
       "doc.tin.t": "印度尼西亚锡锭供应简介",
-      "doc.tin.p": "品级与质量核查、交货与付款条件、出口制度、交易流程",
+      "doc.tin.p": "A 级与 B 级，LME 锡价基准，出口要求与流程",
       "doc.al.t": "印度尼西亚原铝锭供应简介",
-      "doc.al.p": "PT INALUM 瓜拉丹戎冶炼厂铝锭——品级规格、交货与付款条件、交易流程",
+      "doc.al.p": "GB/T 1196 Al99.70，LME 加品级升水，FOB 印度尼西亚",
       "doc.pv.t": "光伏电站构成说明",
       "doc.pv.p": "以 50 MW 标准单元为例，说明设备构成与项目评估数据（韩文）",
       "doc.req.k": "按需提供",
@@ -621,7 +642,14 @@
       "doc.req.a2": "索取简报",
       "o.prof": "索取公司简介",
       "o.brief": "索取贸易简报",
-      "fm.req.note": "已为您选好所需资料，请填写公司名称与联系方式。"
+      "fm.req.note": "已为您选好所需资料，请填写公司名称与联系方式。",
+      "doc.au.p": "按精炼厂化验结算，核实执照，仅限银行转账",
+      "doc.au": "合质金（东非）",
+      "doc.al": "印度尼西亚原铝锭（A7）",
+      "doc.tin": "印度尼西亚锡锭",
+      "doc.cu.p": "坦桑尼亚及印度尼西亚产，Cu ≥ 99.70%，CIF 釜山",
+      "doc.cu": "废铜线（Millberry 级）",
+      "doc.kind": "销售提案 · PDF 3 页"
     }
   };
 
