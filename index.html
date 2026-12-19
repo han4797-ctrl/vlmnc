@@ -21,13 +21,10 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" as="image" type="image/webp" href="assets/opt/hero-port-1440.webp"
         imagesrcset="assets/opt/hero-port-640.webp 640w, assets/opt/hero-port-1024.webp 1024w, assets/opt/hero-port-1440.webp 1440w, assets/opt/hero-port-1536.webp 1536w" imagesizes="100vw">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="fonts/fonts.css?v=2027.2">
   <link rel="icon" href="assets/favicon.png" type="image/png" sizes="64x64">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="css/site.css?v=2027.1">
+  <link rel="stylesheet" href="css/site.css?v=2027.2">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -126,11 +123,13 @@
             <div class="desk-body">
               <p class="desk-k">Base Metals</p>
               <h3 data-i18n="d1.t">비철금속</h3>
-              <ul>
-                <li data-i18n="d1.i1">구리 스크랩 · 구리 캐소드</li>
-                <li data-i18n="d1.i2">주석 괴</li>
-                <li data-i18n="d1.i3">니켈</li>
-                <li data-i18n="d1.i4">알루미늄 잉곳 · 황동 괴</li>
+              <ul class="specs">
+                <li><span data-i18n="d1.i1">구리 스크랩</span><em data-i18n="d1.s1">Millberry · Berry/Candy · Birch/Cliff (ISRI)</em></li>
+                <li><span data-i18n="d1.i5">구리 캐소드</span><em data-i18n="d1.s5">LME Grade A · Cu ≥ 99.99%</em></li>
+                <li><span data-i18n="d1.i2">주석 괴</span><em data-i18n="d1.s2">Sn ≥ 99.9%</em></li>
+                <li><span data-i18n="d1.i3">니켈</span><em data-i18n="d1.s3">Ni ≥ 99.8%</em></li>
+                <li><span data-i18n="d1.i4">알루미늄 잉곳</span><em data-i18n="d1.s4">P1020A · Al ≥ 99.7%</em></li>
+                <li><span data-i18n="d1.i6">황동 괴</span><em data-i18n="d1.s6">성분 분석표 기준</em></li>
               </ul>
               <p class="desk-note" data-i18n="d1.n">LME 기준가 연동 · 분석 성적 기준 정산</p>
             </div>
@@ -143,10 +142,11 @@
             <div class="desk-body">
               <p class="desk-k">Energy</p>
               <h3 data-i18n="d2.t">에너지</h3>
-              <ul>
-                <li data-i18n="d2.i1">EN590 경유 (10ppm)</li>
+              <ul class="specs">
+                <li><span data-i18n="d2.i1">EN590 경유</span><em data-i18n="d2.s1">EN 590 · 황 10ppm</em></li>
+                <li><span data-i18n="d2.i2">인도</span><em data-i18n="d2.s2">FOB · CIF</em></li>
+                <li><span data-i18n="d2.i3">검사</span><em data-i18n="d2.s3">선적항 수량·품질 검사</em></li>
               </ul>
-              <p class="desk-note" data-i18n="d2.n">FOB · CIF · 선적항 수량·품질 검사</p>
             </div>
           </article>
           <article class="desk">
@@ -157,10 +157,11 @@
             <div class="desk-body">
               <p class="desk-k">Precious Metals</p>
               <h3 data-i18n="d3.t">귀금속</h3>
-              <ul>
-                <li data-i18n="d3.i1">금 (도어 · 바)</li>
+              <ul class="specs">
+                <li><span data-i18n="d3.i1">금 바</span><em data-i18n="d3.s1">Au 99.99%</em></li>
+                <li><span data-i18n="d3.i2">금 도어</span><em data-i18n="d3.s2">정련소 분석 후 정산</em></li>
+                <li><span data-i18n="d3.i3">필수 서류</span><em data-i18n="d3.s3">수출 허가 · 원산지 · 분석 성적서</em></li>
               </ul>
-              <p class="desk-note" data-i18n="d3.n">분석 성적서와 출처 증빙 서류 필수</p>
             </div>
           </article>
           <article class="desk">
@@ -171,8 +172,10 @@
             <div class="desk-body">
               <p class="desk-k" data-soon="2027">Power &amp; Renewables</p>
               <h3 data-i18n="d4.t">발전 · 신재생</h3>
-              <ul>
-                <li data-i18n="d4.i1">유틸리티급 태양광 발전</li>
+              <ul class="specs">
+                <li><span data-i18n="d4.i1">유틸리티급 태양광</span><em data-i18n="d4.s1">MW급 발전소</em></li>
+                <li><span data-i18n="d4.i2">사업 구조</span><em data-i18n="d4.s2">전력구매계약(PPA) 기반</em></li>
+                <li><span data-i18n="d4.i3">역할</span><em data-i18n="d4.s3">사업 개발 · EPC 파트너 연계</em></li>
               </ul>
               <p class="desk-note" data-i18n="d4.n">2027년 개시 예정</p>
             </div>
@@ -205,6 +208,67 @@
             <tr><th data-i18n="t.docs">선적 서류</th><td data-i18n="t.docs.v">B/L · 분석 성적서(CoA) · 원산지 증명서(CoO) · 포장명세서 · 검사 증명서</td></tr>
           </tbody>
         </table>
+      </div>
+    </section>
+
+    <section class="sec" id="sellers-buyers">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <p class="eyebrow">Sellers &amp; Buyers</p>
+            <h2 data-i18n="sb.title">공급사 · 구매사</h2>
+          </div>
+          <p class="sec-lead" data-i18n="sb.lead">산지의 공급사와 중국·한국의 구매사 사이에서 계약·검사·결제를 한 흐름으로 묶습니다. 양쪽에 요청하는 것과 드리는 것은 처음부터 분명히 합니다.</p>
+        </div>
+        <div class="sb">
+          <article class="sb-col">
+            <p class="desk-k" data-i18n="sb.s.k">공급사 · 산지</p>
+            <h3 data-i18n="sb.s.t">공급사에게</h3>
+            <div class="sb-two">
+              <div>
+                <h4 data-i18n="sb.need">요청하는 것</h4>
+                <ul>
+                  <li data-i18n="sb.s.n1">법인 서류와 광업·수출 허가</li>
+                  <li data-i18n="sb.s.n2">최근 분석 성적서와 화물 사진·영상</li>
+                  <li data-i18n="sb.s.n3">월 공급 가능량과 선적항</li>
+                  <li data-i18n="sb.s.n4">독립 검사기관의 선적 전 검사 수용</li>
+                </ul>
+              </div>
+              <div>
+                <h4 data-i18n="sb.give">드리는 것</h4>
+                <ul>
+                  <li data-i18n="sb.s.g1">LME 기준가 연동 단가</li>
+                  <li data-i18n="sb.s.g2">확인된 구매처와 반복 물량</li>
+                  <li data-i18n="sb.s.g3">신용장 또는 법인 간 송금 결제</li>
+                  <li data-i18n="sb.s.g4">계약·선적 서류 작성 지원</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+          <article class="sb-col">
+            <p class="desk-k" data-i18n="sb.b.k">구매사 · 제련소</p>
+            <h3 data-i18n="sb.b.t">구매사에게</h3>
+            <div class="sb-two">
+              <div>
+                <h4 data-i18n="sb.need">요청하는 것</h4>
+                <ul>
+                  <li data-i18n="sb.b.n1">법인 서류와 수입 자격</li>
+                  <li data-i18n="sb.b.n2">구매 수량·사양·인도조건</li>
+                  <li data-i18n="sb.b.n3">결제 방식과 신용장 개설 은행</li>
+                </ul>
+              </div>
+              <div>
+                <h4 data-i18n="sb.give">드리는 것</h4>
+                <ul>
+                  <li data-i18n="sb.b.g1">선적항 독립 검사 성적서</li>
+                  <li data-i18n="sb.b.g2">중국·한국 주요 항만 CIF 인도</li>
+                  <li data-i18n="sb.b.g3">원산지·수출 서류 일체</li>
+                  <li data-i18n="sb.b.g4">사양 불일치 시 계약상 정산 기준</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -247,6 +311,10 @@
           <li><p class="pk">East Africa</p><h3 data-i18n="pl3.t">동아프리카</h3><p data-i18n="pl3.p">구리 스크랩 소싱</p></li>
           <li><p class="pk">China</p><h3 data-i18n="pl4.t">중국</h3><p data-i18n="pl4.p">제련소 · 산업 수요처</p></li>
         </ul>
+        <figure class="map-fig">
+          <img src="assets/map-lanes.svg" alt="" width="1160" height="560" decoding="async">
+          <figcaption data-i18n="map.cap">주요 해상 경로: 동아프리카 · 인도네시아 → 중국 · 한국</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -343,6 +411,6 @@
     <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M16.04 3C8.86 3 3.03 8.82 3.03 16c0 2.29.6 4.53 1.74 6.5L3 29l6.66-1.74A12.95 12.95 0 0 0 16.04 29C23.2 29 29.03 23.18 29.03 16S23.2 3 16.04 3zm0 23.8c-1.99 0-3.94-.54-5.64-1.550l-.4-.24-3.950 1.03 1.06-3.85-.26-.4A10.76 10.76 0 0 1 5.23 16c0-5.96 4.85-10.8 10.81-10.8 5.95 0 10.8 4.84 10.8 10.8 0 5.96-4.85 10.8-10.8 10.8zm5.92-8.09c-.32-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.32-.84 1.06-1.03 1.28-.19.22-.38.24-.7.08-.32-.16-1.37-.5-2.6-1.6-.96-.86-1.61-1.92-1.8-2.240-.19-.32-.02-.5.14-.66.15-.14.32-.38.49-.57.16-.19.21-.32.32-.54.11-.22.05-.4-.03-.57-.08-.16-.73-1.76-1-2.41-.26-.63-.53-.55-.73-.56h-.62c-.22 0-.57.08-.86.4-.3.32-1.130 1.1-1.13 2.69 0 1.58 1.16 3.12 1.32 3.33.16.22 2.28 3.48 5.52 4.88.77.33 1.37.53 1.84.68.77.25 1.48.21 2.03.13.62-.09 1.93-.79 2.2-1.55.27-.76.27-1.42.19-1.55-.08-.14-.3-.22-.62-.38z"/></svg>
   </a>
 
-  <script src="js/site.js?v=2027.1"></script>
+  <script src="js/site.js?v=2027.2"></script>
 </body>
 </html>

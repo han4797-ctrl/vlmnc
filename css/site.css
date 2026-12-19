@@ -14,7 +14,7 @@
   --radius: 4px;
   --wrap: 1160px;
   --serif: "Noto Serif KR", "Noto Serif SC", "Songti SC", Georgia, serif;
-  --sans: "Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --sans: "Pretendard", "Pretendard Variable", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -31,6 +31,7 @@ body {
   overflow-wrap: anywhere;
 }
 :lang(zh-CN) body, html[lang="zh-CN"] body { word-break: normal; }
+html[lang="zh-CN"] { --serif: "Noto Serif SC", "Noto Serif KR", "Songti SC", serif; }
 img { max-width: 100%; display: block; }
 a { color: inherit; }
 h1, h2, h3 { font-family: var(--serif); font-weight: 700; line-height: 1.25; margin: 0; letter-spacing: -0.01em; }
@@ -132,6 +133,23 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .other { margin-top: 28px; padding: 20px 24px; border: 1px dashed var(--line); font-size: 15px; color: var(--ink-2); }
 .other a { color: var(--copper); font-weight: 600; }
 
+.specs li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 12px; align-items: baseline; }
+.specs em { font-style: normal; color: var(--muted); font-size: 13.5px; text-align: right; }
+
+/* Sellers & buyers */
+.sb { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.sb-col { background: #fff; border: 1px solid var(--line); padding: 32px 34px 34px; border-top: 3px solid var(--copper); }
+.sb-col h3 { font-size: 26px; margin: 6px 0 22px; }
+.sb-two { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.sb h4 { margin: 0 0 8px; font-size: 13px; letter-spacing: .06em; color: var(--ink); font-weight: 700; padding-bottom: 8px; border-bottom: 2px solid var(--ink); }
+.sb li { padding: 9px 0 9px 16px; border-bottom: 1px solid #eee8dc; font-size: 14.5px; position: relative; color: var(--ink-2); }
+.sb li::before { content: ""; position: absolute; left: 0; top: 18px; width: 6px; height: 6px; background: var(--copper); }
+
+/* Map */
+.map-fig { margin: 56px 0 0; }
+.map-fig img { width: 100%; height: auto; border-radius: 2px; }
+.map-fig figcaption { margin-top: 12px; font-size: 13.5px; color: var(--muted); }
+
 /* Trade */
 .steps { display: grid; grid-template-columns: repeat(4, 1fr); counter-reset: s; border-top: 2px solid var(--ink); }
 .steps li { padding: 26px 22px 0 0; counter-increment: s; }
@@ -171,7 +189,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 
 /* Company */
 .co { display: grid; grid-template-columns: 1.2fr 1fr; gap: 64px; align-items: start; }
-.co-text p { font-size: 18px; color: var(--ink-2); font-family: var(--serif); line-height: 1.8; }
+.co-text p { font-size: 19px; color: var(--ink-2); line-height: 1.75; }
 .co-text p + p { margin-top: 18px; }
 .co-facts { background: #fff; border: 1px solid var(--line); }
 .co-facts div { display: grid; grid-template-columns: 38% 1fr; padding: 16px 22px; border-bottom: 1px solid #eee8dc; font-size: 15px; }
@@ -233,7 +251,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 @media (max-width: 900px) {
   .sec { padding: 80px 0; }
   .sec-head, .co, .ct, .two { grid-template-columns: 1fr; gap: 24px; }
-  .desks { grid-template-columns: 1fr; }
+  .desks, .sb { grid-template-columns: 1fr; }
   .steps, .places { grid-template-columns: 1fr 1fr; gap: 28px 0; }
   .places li:nth-child(odd) { padding-left: 0; border-left: 0; }
   .comp { grid-template-columns: 1fr; }
@@ -259,6 +277,10 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .places li, .places li + li { padding-left: 0; border-left: 0; }
   .strip li, .strip li:first-child { border-left: 0; padding: 16px 0; border-top: 1px solid rgba(255,255,255,.08); }
   .form { grid-template-columns: 1fr; padding: 24px; }
+  .sb-two { grid-template-columns: 1fr; }
+  .sb-col { padding: 24px; }
+  .specs li { grid-template-columns: 1fr; gap: 0; }
+  .specs em { text-align: left; }
   .terms th, .terms td { display: block; width: auto; padding: 10px 18px; }
   .terms th { padding-bottom: 0; border-bottom: 0; }
   .notice { grid-template-columns: 1fr; gap: 10px; padding: 22px; }
