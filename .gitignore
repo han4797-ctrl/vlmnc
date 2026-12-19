@@ -7,11 +7,11 @@ vlmc-*
 # 배포 문서 - 문의 후 개별 배포 정책
 assets/docs/*
 
-# 예외: 공개용 품목 요약본 (가격·마감일 제외본, 2026-09-27)
-!assets/docs/vlmc-aluminium-ingot-summary.pdf
-!assets/docs/vlmc-tin-ingot-summary.pdf
-!assets/docs/vlmc-aluminium-ingot-summary-en.pdf
-!assets/docs/vlmc-tin-ingot-summary-en.pdf
+# 예외: 공개용 판매 제안서 (공급사 실명·가격 제외본, 2026-12-19)
+!assets/docs/vlmc-*-proposal-en.pdf
+!assets/docs/vlmc-*-proposal-ko.pdf
+!assets/docs/vlmc-*-proposal-zh.pdf
+!assets/docs/vlmc-solar-pv-plant-guide.pdf
 
 # 예외: 공개용 태양광 발전소 구성 해설서 (국가명·지명·내부 표시 제거본, 2026-12-06)
 !assets/docs/vlmc-solar-pv-plant-guide.pdf
