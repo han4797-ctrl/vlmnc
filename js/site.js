@@ -134,7 +134,32 @@
       "sb.b.g2": "중국·한국 주요 항만 CIF 인도",
       "sb.b.g3": "원산지·수출 서류 일체",
       "sb.b.g4": "사양 불일치 시 계약상 정산 기준",
-      "map.cap": "주요 해상 경로: 동아프리카 · 인도네시아 → 중국 · 한국"
+      "map.cap": "주요 해상 경로: 동아프리카 · 인도네시아 → 중국 · 한국",
+      "nav.docs": "자료",
+      "g.cs": "구리 스크랩",
+      "g.br": "황동 괴",
+      "g.al": "알루미늄 잉곳",
+      "g.tin": "주석 괴",
+      "g.ni": "니켈 바",
+      "g.en": "EN590 저장 터미널",
+      "g.au": "금 바",
+      "g.wh": "창고 · 선적 전 검수",
+      "doc.title": "자료",
+      "doc.lead": "품목별 공개 요약서는 바로 내려받을 수 있습니다. 회사 소개서와 자원무역 브리핑은 거래 상대를 확인한 뒤 보내 드립니다.",
+      "doc.tin.t": "인도네시아산 주석 괴 공급 안내",
+      "doc.tin.p": "등급·품질 확인, 인도·결제 조건, 수출 제도, 거래 절차",
+      "doc.al.t": "인도네시아산 1차 알루미늄 잉곳 공급 안내",
+      "doc.al.p": "PT INALUM 쿠알라탄중 제련소산 잉곳 — 등급·규격, 인도·결제 조건, 거래 절차",
+      "doc.pv.t": "태양광 발전소 구성 해설서",
+      "doc.pv.p": "50 MW 표준 블록을 예로 든 설비 구성과 사업 검토 수치 해설",
+      "doc.req.k": "요청 시 제공",
+      "doc.req.t": "회사 소개서 · 자원무역 브리핑",
+      "doc.req.p": "회사 소개서(9p)와 자원무역 브리핑(7p)은 문의 양식으로 요청해 주십시오.",
+      "doc.req.a1": "회사 소개서 요청",
+      "doc.req.a2": "브리핑 요청",
+      "o.prof": "회사 소개서 요청",
+      "o.brief": "자원무역 브리핑 요청",
+      "fm.req.note": "요청하실 자료를 선택해 두었습니다. 회사명과 연락처를 적어 주세요."
     },
 
     en: {
@@ -263,7 +288,32 @@
       "sb.b.g2": "CIF delivery to main ports in China and Korea",
       "sb.b.g3": "Full origin and export documents",
       "sb.b.g4": "Contractual settlement basis for off-spec cargo",
-      "map.cap": "Main sea lanes: East Africa · Indonesia → China · Korea"
+      "map.cap": "Main sea lanes: East Africa · Indonesia → China · Korea",
+      "nav.docs": "Documents",
+      "g.cs": "Copper scrap",
+      "g.br": "Brass ingot",
+      "g.al": "Aluminium ingot",
+      "g.tin": "Tin ingot",
+      "g.ni": "Nickel bar",
+      "g.en": "EN590 storage terminal",
+      "g.au": "Gold bars",
+      "g.wh": "Warehouse · pre-shipment check",
+      "doc.title": "Documents",
+      "doc.lead": "Public summaries by commodity can be downloaded now. The company profile and trade briefing are sent once the counterparty is verified.",
+      "doc.tin.t": "Indonesian tin ingot",
+      "doc.tin.p": "Grades and quality checks, delivery and payment, export rules, deal process",
+      "doc.al.t": "Indonesian primary aluminium ingot",
+      "doc.al.p": "Ingot from the PT INALUM Kuala Tanjung smelter — grades, delivery and payment terms, deal process",
+      "doc.pv.t": "Solar PV plant guide",
+      "doc.pv.p": "Plant components and project-review figures, using a 50 MW standard block (Korean)",
+      "doc.req.k": "On request",
+      "doc.req.t": "Company profile · Trade briefing",
+      "doc.req.p": "Request the company profile (9 pages) and trade briefing (7 pages) through the inquiry form.",
+      "doc.req.a1": "Request profile",
+      "doc.req.a2": "Request briefing",
+      "o.prof": "Company profile request",
+      "o.brief": "Trade briefing request",
+      "fm.req.note": "We have selected the document for you. Please add your company and contact details."
     },
 
     id: {
@@ -392,7 +442,32 @@
       "sb.b.g2": "Penyerahan CIF ke pelabuhan utama Tiongkok dan Korea",
       "sb.b.g3": "Dokumen asal dan ekspor lengkap",
       "sb.b.g4": "Dasar penyelesaian kontrak bila spesifikasi tidak sesuai",
-      "map.cap": "Jalur laut utama: Afrika Timur · Indonesia → Tiongkok · Korea"
+      "map.cap": "Jalur laut utama: Afrika Timur · Indonesia → Tiongkok · Korea",
+      "nav.docs": "Dokumen",
+      "g.cs": "Skrap tembaga",
+      "g.br": "Ingot kuningan",
+      "g.al": "Ingot aluminium",
+      "g.tin": "Timah batangan",
+      "g.ni": "Batangan nikel",
+      "g.en": "Terminal penyimpanan EN590",
+      "g.au": "Emas batangan",
+      "g.wh": "Gudang · pemeriksaan pra-pengapalan",
+      "doc.title": "Dokumen",
+      "doc.lead": "Ringkasan publik per komoditas dapat diunduh langsung. Profil perusahaan dan briefing perdagangan dikirim setelah mitra diverifikasi.",
+      "doc.tin.t": "Timah batangan Indonesia",
+      "doc.tin.p": "Grade dan pemeriksaan mutu, penyerahan dan pembayaran, aturan ekspor, proses transaksi",
+      "doc.al.t": "Ingot aluminium primer Indonesia",
+      "doc.al.p": "Ingot dari smelter PT INALUM Kuala Tanjung — grade, syarat penyerahan dan pembayaran, proses transaksi",
+      "doc.pv.t": "Panduan pembangkit listrik tenaga surya",
+      "doc.pv.p": "Komponen pembangkit dan angka kajian proyek dengan contoh blok standar 50 MW (bahasa Korea)",
+      "doc.req.k": "Atas permintaan",
+      "doc.req.t": "Profil perusahaan · Briefing perdagangan",
+      "doc.req.p": "Minta profil perusahaan (9 halaman) dan briefing perdagangan (7 halaman) melalui formulir pertanyaan.",
+      "doc.req.a1": "Minta profil",
+      "doc.req.a2": "Minta briefing",
+      "o.prof": "Permintaan profil perusahaan",
+      "o.brief": "Permintaan briefing perdagangan",
+      "fm.req.note": "Dokumen sudah kami pilihkan. Silakan isi nama perusahaan dan kontak Anda."
     },
 
     zh: {
@@ -521,7 +596,32 @@
       "sb.b.g2": "CIF 交付至中韩主要港口",
       "sb.b.g3": "全套原产地与出口单据",
       "sb.b.g4": "规格不符时按合同结算",
-      "map.cap": "主要海运航线：东非 · 印度尼西亚 → 中国 · 韩国"
+      "map.cap": "主要海运航线：东非 · 印度尼西亚 → 中国 · 韩国",
+      "nav.docs": "资料",
+      "g.cs": "废铜",
+      "g.br": "黄铜锭",
+      "g.al": "铝锭",
+      "g.tin": "锡锭",
+      "g.ni": "镍条",
+      "g.en": "EN590 储油码头",
+      "g.au": "金条",
+      "g.wh": "仓库 · 装运前查验",
+      "doc.title": "资料下载",
+      "doc.lead": "各品类公开简介可直接下载。公司简介与贸易简报在核实交易方后提供。",
+      "doc.tin.t": "印度尼西亚锡锭供应简介",
+      "doc.tin.p": "品级与质量核查、交货与付款条件、出口制度、交易流程",
+      "doc.al.t": "印度尼西亚原铝锭供应简介",
+      "doc.al.p": "PT INALUM 瓜拉丹戎冶炼厂铝锭——品级规格、交货与付款条件、交易流程",
+      "doc.pv.t": "光伏电站构成说明",
+      "doc.pv.p": "以 50 MW 标准单元为例，说明设备构成与项目评估数据（韩文）",
+      "doc.req.k": "按需提供",
+      "doc.req.t": "公司简介 · 贸易简报",
+      "doc.req.p": "公司简介（9 页）与贸易简报（7 页）请通过询价表索取。",
+      "doc.req.a1": "索取公司简介",
+      "doc.req.a2": "索取简报",
+      "o.prof": "索取公司简介",
+      "o.brief": "索取贸易简报",
+      "fm.req.note": "已为您选好所需资料，请填写公司名称与联系方式。"
     }
   };
 
@@ -634,7 +734,8 @@
     form.addEventListener("submit", function (ev) {
       ev.preventDefault();
       var f = form.elements;
-      var need = ["company", "contact", "item", "qty", "inco", "origin"];
+      var isDoc = /^(Company profile|Trade briefing)$/.test(f.item.value);
+      var need = isDoc ? ["company", "contact", "item"] : ["company", "contact", "item", "qty", "inco", "origin"];
       var missing = need.filter(function (n) { return !String(f[n].value || "").trim(); });
       if (missing.length) {
         if (note) { note.textContent = t("fm.err"); note.classList.add("is-err"); }
@@ -657,6 +758,16 @@
       window.location.href = "mailto:" + MAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n"));
     });
   }
+
+  /* Document request buttons */
+  document.querySelectorAll("[data-req]").forEach(function (a) {
+    a.addEventListener("click", function () {
+      if (!form) return;
+      form.elements.item.value = a.getAttribute("data-req");
+      if (note) { note.textContent = t("fm.req.note"); note.classList.remove("is-err"); }
+      setTimeout(function () { form.elements.company.focus({ preventScroll: true }); }, 400);
+    });
+  });
 
   var y = document.getElementById("year");
   if (y) y.textContent = String(new Date().getFullYear());
