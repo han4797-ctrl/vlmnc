@@ -75,8 +75,8 @@
       "fm.inco": "인도조건 · 목적지", "fm.inco.ph": "예: CIF 부산",
       "fm.origin": "원산지",
       "fm.msg": "사양 · 보유 서류", "fm.msg.ph": "등급·성분, 보유한 서류(성적서·원산지 증명서 등)를 적어 주세요.",
-      "fm.send": "메일로 보내기",
-      "fm.note": "보내기를 누르면 trade@vlmnc.net 앞으로 메일 앱이 열립니다.",
+      "fm.send": "문의 보내기",
+      "fm.note": "보내기를 누르면 trade@vlmnc.net으로 바로 전송됩니다.",
       "fm.err": "* 표시 항목을 모두 채워 주세요.",
       "fm.subject": "거래 문의",
       "ft.blurb": "산지에서 검증하고, 계약대로 인도합니다.",
@@ -160,6 +160,12 @@
       "o.prof": "회사 소개서 요청",
       "o.brief": "자원무역 브리핑 요청",
       "fm.req.note": "요청하실 자료를 선택해 두었습니다. 회사명과 연락처를 적어 주세요.",
+      "fm.copied": "내용을 복사했습니다. trade@vlmnc.net 또는 WhatsApp으로 보내 주십시오.",
+      "fm.copy": "내용 복사",
+      "fm.mailapp": "메일 앱으로 보내기",
+      "fm.fail": "전송하지 못했습니다. 아래 버튼으로 메일 앱에서 보내거나 내용을 복사해 trade@vlmnc.net 또는 WhatsApp으로 보내 주십시오.",
+      "fm.ok": "문의가 접수되었습니다. 확인 후 회신드리겠습니다.",
+      "fm.sending": "보내는 중입니다…",
       "doc.au.p": "정련소 분석 기준 정산, 면허·수출허가 확인, 은행 송금만",
       "doc.au": "금 도레바 (동아프리카)",
       "doc.al": "인도네시아산 1차 알루미늄 잉곳 (A7)",
@@ -236,8 +242,8 @@
       "fm.inco": "Incoterms · destination", "fm.inco.ph": "e.g. CIF Busan",
       "fm.origin": "Origin",
       "fm.msg": "Specification · documents available", "fm.msg.ph": "Grade, assay and the documents you hold (CoA, CoO, etc.).",
-      "fm.send": "Send by email",
-      "fm.note": "Sending opens your mail app addressed to trade@vlmnc.net.",
+      "fm.send": "Send inquiry",
+      "fm.note": "Your inquiry is sent directly to trade@vlmnc.net.",
       "fm.err": "Please fill in all fields marked *.",
       "fm.subject": "Trade inquiry",
       "ft.blurb": "Verified at origin, delivered on contract.",
@@ -321,6 +327,12 @@
       "o.prof": "Company profile request",
       "o.brief": "Trade briefing request",
       "fm.req.note": "We have selected the document for you. Please add your company and contact details.",
+      "fm.copied": "Copied. Please send it to trade@vlmnc.net or by WhatsApp.",
+      "fm.copy": "Copy inquiry",
+      "fm.mailapp": "Open in mail app",
+      "fm.fail": "We could not send your inquiry. Use the buttons below to send it from your mail app, or copy it to trade@vlmnc.net or WhatsApp.",
+      "fm.ok": "Thank you. Your inquiry has been received and we will reply after review.",
+      "fm.sending": "Sending…",
       "doc.au.p": "Settled on refinery assay, licences verified, bank transfer only",
       "doc.au": "Gold doré (East Africa)",
       "doc.al": "Indonesian primary aluminium ingot (A7)",
@@ -397,8 +409,8 @@
       "fm.inco": "Incoterms · tujuan", "fm.inco.ph": "mis. CIF Busan",
       "fm.origin": "Asal barang",
       "fm.msg": "Spesifikasi · dokumen tersedia", "fm.msg.ph": "Grade, kadar, dan dokumen yang Anda miliki (CoA, SKA, dll.).",
-      "fm.send": "Kirim lewat email",
-      "fm.note": "Tombol kirim akan membuka aplikasi email ke trade@vlmnc.net.",
+      "fm.send": "Kirim pertanyaan",
+      "fm.note": "Pertanyaan Anda dikirim langsung ke trade@vlmnc.net.",
       "fm.err": "Mohon isi semua kolom bertanda *.",
       "fm.subject": "Pertanyaan dagang",
       "ft.blurb": "Diverifikasi di asal, dikirim sesuai kontrak.",
@@ -482,6 +494,12 @@
       "o.prof": "Permintaan profil perusahaan",
       "o.brief": "Permintaan briefing perdagangan",
       "fm.req.note": "Dokumen sudah kami pilihkan. Silakan isi nama perusahaan dan kontak Anda.",
+      "fm.copied": "Sudah disalin. Silakan kirim ke trade@vlmnc.net atau WhatsApp.",
+      "fm.copy": "Salin pertanyaan",
+      "fm.mailapp": "Buka di aplikasi email",
+      "fm.fail": "Pertanyaan tidak dapat dikirim. Gunakan tombol di bawah untuk mengirim lewat aplikasi email, atau salin dan kirim ke trade@vlmnc.net atau WhatsApp.",
+      "fm.ok": "Terima kasih. Pertanyaan Anda telah kami terima dan akan kami balas setelah ditinjau.",
+      "fm.sending": "Mengirim…",
       "doc.au.p": "Berdasarkan assay kilang, izin diverifikasi, hanya transfer bank",
       "doc.au": "Emas doré (Afrika Timur)",
       "doc.al": "Ingot aluminium primer Indonesia (A7)",
@@ -558,8 +576,8 @@
       "fm.inco": "贸易术语 · 目的地", "fm.inco.ph": "例：CIF 釜山",
       "fm.origin": "原产地",
       "fm.msg": "规格 · 现有单据", "fm.msg.ph": "请填写品级、成分及现有单据（化验证书、原产地证等）。",
-      "fm.send": "通过邮件发送",
-      "fm.note": "点击发送将打开邮件应用，收件人为 trade@vlmnc.net。",
+      "fm.send": "提交询价",
+      "fm.note": "点击提交后，询价将直接发送至 trade@vlmnc.net。",
       "fm.err": "请填写所有带 * 的项目。",
       "fm.subject": "贸易询价",
       "ft.blurb": "产地核验，按合同交付。",
@@ -643,6 +661,12 @@
       "o.prof": "索取公司简介",
       "o.brief": "索取贸易简报",
       "fm.req.note": "已为您选好所需资料，请填写公司名称与联系方式。",
+      "fm.copied": "已复制，请发送至 trade@vlmnc.net 或 WhatsApp。",
+      "fm.copy": "复制询价内容",
+      "fm.mailapp": "用邮件应用发送",
+      "fm.fail": "发送失败。请使用下方按钮通过邮件应用发送，或复制内容后发送至 trade@vlmnc.net 或 WhatsApp。",
+      "fm.ok": "感谢您的询价，我们已收到，审核后将尽快回复。",
+      "fm.sending": "正在发送…",
       "doc.au.p": "按精炼厂化验结算，核实执照，仅限银行转账",
       "doc.au": "合质金（东非）",
       "doc.al": "印度尼西亚原铝锭（A7）",
@@ -755,45 +779,102 @@
     });
   }
 
-  /* Inquiry form → mail app */
+  /* Inquiry form → sent directly through FormSubmit to MAIL; mail app / copy as fallback */
+  var FORM_ENDPOINT = "https://formsubmit.co/ajax/" + MAIL;
   var form = document.getElementById("inq");
   var note = document.getElementById("fmNote");
+  var fb = document.getElementById("fmFallback");
+  var sendBtn = form ? form.querySelector('button[type="submit"]') : null;
+  var lastMail = null;
+  /* form.elements.item is a built-in method, so look fields up by name */
+  function fld(name) { return form ? form.querySelector('[name="' + name + '"]') : null; }
+  function val(name) { var el = fld(name); return el ? String(el.value || "").trim() : ""; }
+
+  function setNote(key, cls) {
+    if (!note) return;
+    note.textContent = t(key);
+    note.classList.remove("is-err", "is-ok");
+    if (cls) note.classList.add(cls);
+  }
+
   if (form) {
     form.addEventListener("submit", function (ev) {
       ev.preventDefault();
-      var f = form.elements;
-      var isDoc = /^(Company profile|Trade briefing)$/.test(f.item.value);
+      if (val("_honey")) return;
+      var isDoc = /^(Company profile|Trade briefing)$/.test(val("item"));
       var need = isDoc ? ["company", "contact", "item"] : ["company", "contact", "item", "qty", "inco", "origin"];
-      var missing = need.filter(function (n) { return !String(f[n].value || "").trim(); });
-      if (missing.length) {
-        if (note) { note.textContent = t("fm.err"); note.classList.add("is-err"); }
-        f[missing[0]].focus();
-        return;
-      }
-      if (note) { note.textContent = t("fm.note"); note.classList.remove("is-err"); }
-      var lines = [
-        t("fm.co") + ": " + f.company.value.trim(),
-        t("fm.contact") + ": " + f.contact.value.trim(),
-        t("fm.item") + ": " + f.item.value,
-        t("fm.qty") + ": " + f.qty.value.trim(),
-        t("fm.inco") + ": " + f.inco.value.trim(),
-        t("fm.origin") + ": " + f.origin.value.trim(),
-        "",
-        t("fm.msg") + ":",
-        f.msg.value.trim()
+      var missing = need.filter(function (n) { return !val(n); });
+      if (missing.length) { setNote("fm.err", "is-err"); fld(missing[0]).focus(); return; }
+
+      var fields = [
+        [t("fm.co"), val("company")],
+        [t("fm.contact"), val("contact")],
+        [t("fm.item"), val("item")],
+        [t("fm.qty"), val("qty")],
+        [t("fm.inco"), val("inco")],
+        [t("fm.origin"), val("origin")],
+        [t("fm.msg"), val("msg")]
       ];
-      var subject = "[VL M&C] " + t("fm.subject") + " — " + f.item.value + " / " + f.company.value.trim();
-      window.location.href = "mailto:" + MAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n"));
+      var subject = "[VL M&C] " + t("fm.subject") + " — " + val("item") + " / " + val("company");
+      var text = fields.map(function (r) { return r[0] + ": " + r[1]; }).join("\n");
+      lastMail = { subject: subject, text: text };
+
+      var payload = { _subject: subject, _template: "table", _captcha: "false", "Language": current };
+      fields.forEach(function (r) { payload[r[0]] = r[1] || "-"; });
+      var contact = val("contact");
+      if (/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(contact)) payload._replyto = contact;
+
+      if (fb) fb.hidden = true;
+      if (sendBtn) sendBtn.disabled = true;
+      setNote("fm.sending");
+
+      var ctrl = window.AbortController ? new AbortController() : null;
+      var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, 20000);
+      fetch(FORM_ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify(payload),
+        signal: ctrl ? ctrl.signal : undefined
+      }).then(function (r) {
+        return r.json().catch(function () { return {}; }).then(function (j) {
+          if (!r.ok || String(j.success) === "false") throw new Error("send failed");
+        });
+      }).then(function () {
+        clearTimeout(timer);
+        form.reset();
+        setNote("fm.ok", "is-ok");
+      }).catch(function () {
+        clearTimeout(timer);
+        setNote("fm.fail", "is-err");
+        if (fb) fb.hidden = false;
+      }).then(function () {
+        if (sendBtn) sendBtn.disabled = false;
+      });
     });
   }
+
+  var mailBtn = document.getElementById("fmMailApp");
+  if (mailBtn) mailBtn.addEventListener("click", function () {
+    if (!lastMail) return;
+    window.location.href = "mailto:" + MAIL + "?subject=" + encodeURIComponent(lastMail.subject) + "&body=" + encodeURIComponent(lastMail.text);
+  });
+  var copyBtn = document.getElementById("fmCopy");
+  if (copyBtn) copyBtn.addEventListener("click", function () {
+    if (!lastMail) return;
+    var all = "To: " + MAIL + "\n" + lastMail.subject + "\n\n" + lastMail.text;
+    var done = function () { setNote("fm.copied", "is-ok"); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(all).then(done, function () { window.prompt(MAIL, all); });
+    } else { window.prompt(MAIL, all); }
+  });
 
   /* Document request buttons */
   document.querySelectorAll("[data-req]").forEach(function (a) {
     a.addEventListener("click", function () {
       if (!form) return;
-      form.elements.item.value = a.getAttribute("data-req");
+      fld("item").value = a.getAttribute("data-req");
       if (note) { note.textContent = t("fm.req.note"); note.classList.remove("is-err"); }
-      setTimeout(function () { form.elements.company.focus({ preventScroll: true }); }, 400);
+      setTimeout(function () { fld("company").focus({ preventScroll: true }); }, 400);
     });
   });
 
