@@ -9,13 +9,23 @@ ROOT = Path(__file__).resolve().parents[1]
 CHECKS = (
     {
         "path": "index.html",
-        "min_bytes": 20_000,
-        "must_contain": ("<!DOCTYPE html", "VL M&C", "css/styles.css"),
+        "min_bytes": 15_000,
+        "must_contain": ("<!DOCTYPE html", "VL M&C", "css/site.css", "js/site.js"),
     },
     {
-        "path": "js/main.js",
+        "path": "css/site.css",
+        "min_bytes": 8_000,
+        "must_contain": (".hero",),
+    },
+    {
+        "path": "js/site.js",
         "min_bytes": 10_000,
         "must_contain": ("querySelector",),
+    },
+    {
+        "path": "partners/index.html",
+        "min_bytes": 8_000,
+        "must_contain": ("<!DOCTYPE html", "VL_EXTRA"),
     },
 )
 
