@@ -438,6 +438,41 @@ a[href^="mailto:"] {
   padding: 128px 0 56px;
 }
 
+.hero-greeting {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  max-width: 100%;
+  margin-bottom: 18px;
+  padding: 8px 14px;
+  border: 1px solid rgba(228, 197, 106, 0.35);
+  border-radius: 999px;
+  background: rgba(7, 21, 37, 0.55);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+.hero-greeting-tag {
+  color: var(--gold-2);
+  font-family: Outfit, Pretendard, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.hero-greeting-text {
+  color: rgba(250, 246, 236, 0.92);
+  font-size: 13px;
+  line-height: 1.45;
+}
+@media (max-width: 640px) {
+  .hero-greeting {
+    border-radius: 14px;
+    padding: 10px 14px;
+  }
+}
+
 .eyebrow {
   color: var(--gold-ink);
   font-family: Cinzel, Outfit, "PingFang SC", "Microsoft YaHei", serif;
