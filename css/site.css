@@ -82,7 +82,15 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   content: ""; position: absolute; inset: 0;
   background: linear-gradient(180deg, rgba(14,27,44,.55) 0%, rgba(14,27,44,.55) 40%, rgba(14,27,44,.92) 100%);
 }
-.hero-in { position: relative; z-index: 1; padding: 150px 28px 72px; width: 100%; }
+.hero-compass {
+  position: absolute; z-index: 1; top: 104px; right: 4%;
+  width: min(34vw, 400px); height: auto;
+  color: var(--gold); opacity: .26; pointer-events: none;
+  transform-origin: 50% 50%; animation: compassDrift 90s linear infinite;
+}
+@keyframes compassDrift { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .hero-compass { animation: none; } }
+.hero-in { position: relative; z-index: 2; padding: 150px 28px 72px; width: 100%; }
 .ny {
   display: inline-flex; gap: 14px; align-items: baseline; flex-wrap: wrap;
   border: 1px solid rgba(216,180,106,.45); border-radius: 999px;
@@ -301,6 +309,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .nav .langs { margin-top: 14px; align-self: flex-start; }
   .nav .hdr-cta { margin-top: 14px; text-align: center; border-bottom: 0; }
   .hero { min-height: 92vh; }
+  .hero-compass { top: 72px; right: -14%; width: 230px; opacity: .2; }
   .hero-in { padding-top: 110px; padding-bottom: 48px; }
   .ny { border-radius: 10px; }
   .steps, .places, .strip ul { grid-template-columns: 1fr; }
