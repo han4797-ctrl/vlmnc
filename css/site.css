@@ -220,6 +220,10 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .co { display: grid; grid-template-columns: 1.2fr 1fr; gap: 64px; align-items: start; }
 .co-text p { font-size: 19px; color: var(--ink-2); line-height: 1.75; }
 .co-text p + p { margin-top: 18px; }
+.co-text .co-motto { font-family: var(--serif); font-weight: 700; font-size: clamp(22px, 2.4vw, 28px); line-height: 1.4; color: var(--copper); margin-bottom: 26px; }
+.co-side { display: grid; gap: 28px; justify-items: center; }
+.co-emblem { width: min(260px, 70%); height: auto; }
+.co-side .co-facts { width: 100%; }
 .co-facts { background: #fff; border: 1px solid var(--line); }
 .co-facts div { display: grid; grid-template-columns: 38% 1fr; padding: 16px 22px; border-bottom: 1px solid #eee8dc; font-size: 15px; }
 .co-facts div:last-child { border-bottom: 0; }
