@@ -1,0 +1,57 @@
+/* VL M&C — scroll voyage (trade section). Without JS or with reduced motion it is a still chart. */
+#trade { overflow: visible; }
+.voy { position: relative; z-index: 1; margin-bottom: 72px; }
+.voy-pin { background: var(--paper); border-block: 1px solid var(--sepia); }
+.voy-sea { position: relative; aspect-ratio: 2000 / 420; overflow: hidden; border-bottom: 1px solid var(--sepia); background: #eadfc4; }
+.voy-sea svg { display: block; width: 100%; height: 100%; }
+.voy-t {
+  position: absolute; left: max(28px, calc((100vw - var(--wrap)) / 2 + 28px)); top: 18px; padding: 8px 16px;
+  font-size: 17px; background: var(--card); border: 1px solid var(--sepia); box-shadow: inset 0 0 0 2px var(--card), inset 0 0 0 3px var(--line);
+}
+.voy-stop circle { fill: #f8f2e3; stroke: #5a4526; stroke-width: 2; }
+.voy-stop .in { fill: #9a5528; stroke: none; }
+.voy-bar { height: 6px; margin-top: 20px; border: 1px solid var(--ink); background: repeating-linear-gradient(90deg, rgba(27,42,61,.28) 0 48px, transparent 48px 96px); }
+.voy-bar i { display: block; height: 100%; background: var(--copper); transform-origin: 0 50%; }
+.voy-caps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0 28px; padding: 14px 0 18px; }
+.voy-caps li { display: grid; grid-template-columns: auto 1fr; column-gap: 10px; align-items: baseline; align-content: start; }
+.voy-caps .vn { font: 700 14px var(--serif); color: var(--copper); }
+.voy-caps h4 { margin: 0; font: 700 19px/1.4 var(--serif); }
+.voy-caps p { grid-column: 1 / -1; font-size: 14.5px; line-height: 1.55; color: var(--ink-2); margin-top: 4px; }
+.steps-t { font-size: 22px; margin-bottom: 20px; }
+
+.voy.is-live { height: 330vh; }
+.voy.is-live .voy-pin { position: sticky; top: 76px; height: calc(100vh - 76px); height: calc(100svh - 76px); display: flex; flex-direction: column; }
+.voy.is-live .voy-sea { flex: 1; height: auto; min-height: 0; aspect-ratio: auto; }
+.voy.is-live .voy-caps li { opacity: .5; transition: opacity .35s; }
+.voy.is-live .voy-caps li.on { opacity: 1; }
+.voy.is-live .voy-stop .in { opacity: 0; transition: opacity .3s; }
+.voy.is-live .voy-stop.on .in { opacity: 1; }
+
+@media (max-width: 768px) {
+  .voy-t { left: 20px; top: 16px; font-size: 16px; }
+  .voy-sea { aspect-ratio: auto; height: 300px; }
+  .voy-caps { grid-template-columns: 1fr; gap: 16px; }
+  .voy-caps p { font-size: 15.5px; }
+  .voy.is-live .voy-pin { top: 64px; height: calc(100vh - 64px); height: calc(100svh - 64px); }
+  /* One stage at a time: captions share a single cell */
+  .voy.is-live .voy-caps { padding: 14px 68px 28px 0; gap: 0; }
+  .voy.is-live .voy-caps li { grid-area: 1 / 1; opacity: 0; }
+  .voy.is-live .voy-caps li.on { opacity: 1; }
+}
+
+/* Header: keep menu words whole (Indonesian labels are long) */
+.hdr .brand { flex-shrink: 0; }
+.hdr .nav a, .hdr .langs button { overflow-wrap: normal; }
+.hdr .langs { flex-shrink: 0; }
+@media (min-width: 641px) {
+  html[lang="id"] .hdr-in, html[lang="id"] .nav { gap: 13px; }
+  html[lang="id"] .nav a { font-size: 13.5px; line-height: 1.35; }
+  html[lang="id"] .hdr-cta { padding: 10px 13px; }
+}
+@media (min-width: 1081px) { .hdr .nav a { white-space: nowrap; } }
+@media (min-width: 641px) and (max-width: 900px) {
+  .hdr-in, .nav { gap: 12px; }
+  .nav a { font-size: 13px; line-height: 1.35; }
+  .hdr .langs button { padding: 8px 7px; }
+  .hdr .brand small { display: none; }
+}
