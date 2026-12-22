@@ -1,0 +1,134 @@
+/* VL M&C — Nautical chart theme (layer over site.css) */
+:root {
+  --ivory: #efe6d1;
+  --paper: #f3ebd8;
+  --card: #f8f2e3;
+  --line: #cbb994;
+  --line-2: #ddd0b2;
+  --ink: #1b2a3d;
+  --ink-2: #44505e;
+  --muted: #7a6d57;
+  --sepia: #5a4526;
+  --copper: #9a5528;
+  --grat: rgba(90, 69, 38, .075);
+  --grat-dark: rgba(216, 180, 106, .07);
+  --noise: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .27 0 0 0 0 .15 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Paper + graticule (latitude / longitude lines) */
+body { background-color: var(--ivory); background-image: var(--noise); }
+.sec {
+  position: relative;
+  background-image:
+    linear-gradient(var(--grat) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grat) 1px, transparent 1px),
+    var(--noise);
+  background-size: 160px 160px, 160px 160px, 220px 220px;
+  background-position: center top;
+}
+.sec-paper { background-color: var(--paper); }
+.sec + .sec { border-top: 1px solid var(--sepia); }
+
+/* Neatline: the alternating border scale found on old charts */
+.sec::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 6px;
+  background: repeating-linear-gradient(90deg, rgba(90,69,38,.55) 0 80px, transparent 80px 160px);
+  border-bottom: 1px solid rgba(90,69,38,.45);
+  background-position: center top;
+}
+
+/* Rhumb-line roses, as drawn on portolan charts */
+#desks, #presence, #contact, #trade { overflow: hidden; }
+#desks::after, #presence::after, #contact::after, #trade::after {
+  content: ""; position: absolute; width: 1100px; aspect-ratio: 1; pointer-events: none;
+  background: url(../assets/chart/rhumb.svg) center / contain no-repeat; opacity: .32; z-index: 0;
+}
+#desks::after { top: -260px; right: -420px; }
+#trade::after { bottom: -620px; left: -480px; }
+#presence::after { top: -200px; left: -460px; }
+#contact::after { bottom: -520px; right: -380px; }
+.sec > .wrap { position: relative; z-index: 1; }
+
+/* Section labels as chart legends: Nº, title, coordinate */
+main { counter-reset: chart; }
+.sec .eyebrow { counter-increment: chart; }
+.sec .eyebrow {
+  display: inline-flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline;
+  color: var(--sepia); letter-spacing: .2em; padding-bottom: 12px; margin-bottom: 20px;
+  background: repeating-linear-gradient(90deg, var(--sepia) 0 1px, transparent 1px 10px) left bottom / 100% 5px no-repeat;
+  border-bottom: 1px solid var(--sepia);
+}
+.sec .eyebrow::before {
+  content: "Nº " counter(chart, decimal-leading-zero);
+  font-family: var(--serif); letter-spacing: .06em; color: var(--copper);
+}
+.sec .eyebrow[data-coord]::after {
+  content: attr(data-coord); font-weight: 500; letter-spacing: .08em; color: var(--muted); font-variant-numeric: tabular-nums;
+}
+.sec-head h2 { color: var(--ink); }
+
+/* Cards become cartouches: thin double rule on warm paper */
+.desk, .gal figure, .doc, .sb-col, .co-facts, .form, .terms {
+  background: var(--card);
+  border: 1px solid var(--line);
+  box-shadow: inset 0 0 0 3px var(--card), inset 0 0 0 4px var(--line-2);
+}
+.sb-col { border-top: 3px solid var(--copper); }
+.desk ul li, .sb li, .co-facts div, .terms th, .terms td { border-color: var(--line-2); }
+.other { border-color: var(--line); background: rgba(248,242,227,.6); }
+.form input, .form select, .form textarea { background: #fbf7ec; border-color: var(--line); }
+.btn-line { background: transparent; }
+.doc-req { background: var(--navy); border-color: var(--navy); box-shadow: inset 0 0 0 3px var(--navy), inset 0 0 0 4px rgba(216,180,106,.45); }
+
+/* Photographs read as plates in an atlas */
+.desk img, .gal img { filter: sepia(.22) saturate(.88) contrast(1.03); }
+.desk img { border-bottom: 1px solid var(--line); }
+.map-fig img { filter: sepia(.12); border: 1px solid var(--line); box-shadow: 0 0 0 5px var(--paper), 0 0 0 6px var(--line); }
+
+/* Rules in step and place lists: chart scale */
+.steps, .places { border-top: 0; position: relative; padding-top: 8px; }
+.steps::before, .places::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 6px;
+  background: repeating-linear-gradient(90deg, var(--ink) 0 48px, transparent 48px 96px);
+  border: 1px solid var(--ink);
+}
+.places li + li { border-left-color: var(--line); }
+
+/* Night chart: dark sections, header, hero, footer */
+.sec-dark {
+  background-color: var(--navy);
+  background-image:
+    linear-gradient(var(--grat-dark) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grat-dark) 1px, transparent 1px);
+  background-size: 160px 160px, 160px 160px;
+}
+.sec-dark::before { background: repeating-linear-gradient(90deg, rgba(216,180,106,.5) 0 80px, transparent 80px 160px); border-bottom-color: rgba(216,180,106,.35); }
+.sec-dark .eyebrow { color: var(--gold); border-bottom-color: var(--gold); background-image: repeating-linear-gradient(90deg, var(--gold) 0 1px, transparent 1px 10px); }
+.sec-dark .eyebrow::before { color: var(--gold); }
+.sec-dark .eyebrow[data-coord]::after { color: rgba(255,255,255,.55); }
+.sec-dark h2 { color: #fff; }
+
+.hero picture::after {
+  content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background-image:
+    linear-gradient(rgba(216,180,106,.09) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(216,180,106,.09) 1px, transparent 1px);
+  background-size: 160px 160px; background-position: center center;
+}
+.hero::before {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 6px; z-index: 3;
+  background: repeating-linear-gradient(90deg, rgba(216,180,106,.6) 0 80px, transparent 80px 160px);
+  border-top: 1px solid rgba(216,180,106,.45);
+}
+.strip { background-image: linear-gradient(90deg, var(--grat-dark) 1px, transparent 1px); background-size: 160px 100%; }
+.ftr { background-image: linear-gradient(var(--grat-dark) 1px, transparent 1px), linear-gradient(90deg, var(--grat-dark) 1px, transparent 1px); background-size: 160px 160px; }
+
+@media (max-width: 640px) {
+  .sec { background-size: 96px 96px, 96px 96px, 220px 220px; }
+  .sec::before, .hero::before { background-size: auto; }
+  #desks::after, #presence::after, #contact::after, #trade::after { width: 720px; opacity: .26; }
+  #desks::after { top: -200px; right: -380px; }
+  #presence::after { top: -160px; left: -420px; }
+  .sec .eyebrow { display: flex; }
+  .sec .eyebrow[data-coord]::after { flex-basis: 100%; letter-spacing: .06em; }
+}
